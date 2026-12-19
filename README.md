@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date:8.12.26
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -31,9 +31,108 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
-
+```
+<html>
+    <head>
+        <title>
+            MY TIMETABLE SLOT
+        </title>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    </head>
+     <body align="center">
+        <table class="table table-bordered table-hover">
+            <caption> SLOT TIMETABLE -Sangamithra.R(26001739) </caption>
+            <tr class="bg-primary">
+                <th> Day/Time </th>
+                <th> Monday </th>
+                <th> Tuesday </th>
+                <th> Wednesday </th>
+                <th> Thurday </th>
+                <th> Friday </th>
+                <th> Saturday </th>                                                                                             
+            </tr>
+            <tr class="bg-warning">
+                <th> 8 - 9:29 </th>
+                <td> FREE SLOT </td>
+                <td> CA </td>
+                <td> CALC </td>
+                <td> FREE SLOT</td>
+                <td> EDM </td>
+                <td> CALC </td>
+            </tr>
+            <tr class="bg-warning">
+                <th> 9:45 - 11:14 </th>
+                <td> CA </td>
+                <td> PY</td>
+                <td> FREE SLOT </td>
+                <td> PY</td>
+                <td> PY  </td>
+                <td> FWAD</td>
+            </tr>
+            <tr class="bg-warning">
+               <th> 11:15 - 1:14 </th>
+                <td colspan="6"> LUNCH </td> 
+            </tr>
+            <tr class="bg-warning">
+                <th> 1:15 - 2:44 </th>
+                <td colspan ="3"> FREE SLOT </td>
+                <td> EDM </td>
+                <td>FWAD</td>
+                <td>FWAD</td>
+            </tr>
+            <tr class="bg-warning">
+                <th> 3 - 4:30  </th>
+                <td colspan="4"> FREE SLOT </td>
+                <td> BEEE </td>
+                <td> FREE SLOT </td>
+            </tr>
+        </table>
+        <br><br>
+        <table class="table table-bordered table-hover">
+            <tr class="bg-primary">
+                <th> S .NO </th>
+                <th> Subject Code </th>
+                <th> Subject Name</th>
+            </tr>
+            <tr class="bg-warning">
+                <th> 1. </th>
+                <th> 19AI414 </th>
+                <th> Fundamentals od web application (FWAD) </th>
+            </tr>
+            <tr class="bg-warning">
+                <th> 2. </th>
+                <th> 19CS305 </th>
+                <th> Computer Architecture (CA) </th>
+            </tr>
+            <tr class="bg-warning">
+                <th> 3. </th>
+                <th> 19AI302 </th>
+                <th> Engineering Design and Modelling (EDM) </th>
+            </tr>
+            <tr class="bg-warning">
+                <th> 4. </th>
+                <th> 19AI301 </th>
+                <th> Python Programming (PY) </th>
+            </tr>
+            <tr class="bg-warning">
+                <th> 5. </th>
+                <th> 19MA201 </th>
+                <th> Calculus and Matrix (MATH) </th>
+            </tr>
+            <tr class="bg-warning">
+                <th> 6 </th>
+                <th> 19EE305 </th>
+                <th> Basic Electrical, Electronics And Measurement Engineering (BEEE) </th>
+            </tr>
+        </table>
+    </body>
+</html>
+```
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot (113)" src="https://github.com/user-attachments/assets/227b01ed-845f-4677-92bb-c94c1fbb37e3" />
 
 
 ## RESULT:
